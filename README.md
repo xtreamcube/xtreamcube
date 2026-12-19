@@ -33,6 +33,11 @@ These are the official XtreamCube and XtreamGate addresses. Support is on the li
 <td width="33%"><a href="https://xtreamcube.github.io/m3u-or-m3u8/"><img src="https://xtreamcube.github.io/assets/img/cover-m3u8.jpg" alt="M3U or M3U8?" width="260"><br>M3U or M3U8?</a></td>
 <td width="33%"><a href="https://xtreamcube.github.io/tv-guide-checker/"><img src="https://xtreamcube.github.io/assets/img/cover-guide-tool.jpg" alt="Tool: TV guide checker" width="260"><br>Tool: TV guide checker</a></td>
 </tr>
+<tr>
+<td width="33%"><a href="https://xtreamcube.github.io/open-check-m3u-playlist/"><img src="https://xtreamcube.github.io/assets/img/cover-open.jpg" alt="Open and check a playlist" width="260"><br>Open and check a playlist</a></td>
+<td width="33%"><a href="https://xtreamcube.github.io/one-login-one-screen/"><img src="https://xtreamcube.github.io/assets/img/cover-connections.jpg" alt="One login, one screen" width="260"><br>One login, one screen</a></td>
+<td width="33%"><a href="https://xtreamcube.github.io/xtreamcube-faq/"><img src="https://xtreamcube.github.io/assets/img/cover-faq.jpg" alt="XtreamCube FAQ" width="260"><br>XtreamCube FAQ</a></td>
+</tr>
 </table>
 
 ## Open source
